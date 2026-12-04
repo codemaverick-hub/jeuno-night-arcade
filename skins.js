@@ -12,19 +12,19 @@ window.SKINS = {
   default: { name: "Lilisette", era: "present" },
   shikareez: {
     name: "Shikaree Z", era: "present", aliases: ["alt"],
-    still: "art/shikaree-z-arcade-window.jpg",
+    still: "art/shikaree-z-arcade-window-v2.jpg",
     clips: [],
     fx: {
       match: /shikaree-z-arcade-window/i,
       aspect: 1672 / 941,
       fx: {
         emit: [
-          { t: "steam", x: .468, y: .395, s: .6, a: .55 },  // teacup
-          { t: "glow",  x: .038, y: .125, s: .9, a: .6 },   // wall lantern, top left
+          { t: "steam", x: .468, y: .385, s: .6, a: .55 },  // teacup
+          { t: "glow",  x: .038, y: .107, s: .9, a: .6 },   // wall lantern, top left
           { t: "glow",  x: .018, y: .800, s: .8, a: .55 },  // floor lantern, bottom left
-          { t: "glow",  x: .772, y: .468, s: .5, a: .45 },  // amber crystal at the foot of the twin spire
-          { t: "glow",  x: .862, y: .178, s: .35, a: .35 }, // airship lanterns
-          { t: "glow",  x: .780, y: .660, s: .7, a: .3 },   // lit arcade below
+          { t: "glow",  x: .772, y: .470, s: .5, a: .45 },  // amber crystal at the foot of the twin spire
+          { t: "glow",  x: .865, y: .170, s: .35, a: .35 }, // airship lanterns
+          { t: "glow",  x: .780, y: .675, s: .7, a: .3 },   // lit arcade below
         ],
         rain: [],
       },
